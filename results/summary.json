@@ -1,0 +1,103 @@
+{
+  "pages_listed": 53,
+  "pages_analyzed": 34,
+  "captures_analyzed": 246,
+  "window": "2024-01 to 2025-10, one Wayback capture per quarter (Jan, Apr, Jul, Oct)",
+  "survival_by_strategy": {
+    "3": {
+      "id": 0.8462,
+      "name": 0.9299,
+      "text": 0.9227,
+      "css": 0.8923,
+      "xpath": 0.7923
+    },
+    "6": {
+      "id": 0.8245,
+      "name": 0.8796,
+      "text": 0.8849,
+      "css": 0.8038,
+      "xpath": 0.6702
+    },
+    "12": {
+      "id": 0.7483,
+      "name": 0.8465,
+      "text": 0.7995,
+      "css": 0.7066,
+      "xpath": 0.5303
+    }
+  },
+  "coverage_by_strategy": {
+    "id": 0.4996,
+    "name": 0.2592,
+    "text": 0.8108,
+    "css": 0.8095,
+    "xpath": 1.0
+  },
+  "id_survival_6m_generated": 0.1263,
+  "id_pairs_6m_generated": 285,
+  "pages_with_generated_ids": 6,
+  "id_survival_6m_semantic": 0.868,
+  "id_pairs_6m_semantic": 1636,
+  "pages_with_semantic_ids": 32,
+  "pages_with_any_break": {
+    "3": 0.3987,
+    "6": 0.4887,
+    "12": 0.6029
+  },
+  "share_elements_broken": {
+    "3": 0.0985,
+    "6": 0.1397,
+    "12": 0.2259
+  },
+  "breaks_3m": 900,
+  "breaks_3m_fallback_recoverable": 0.67,
+  "pages_never_broke": 9,
+  "median_months_to_first_break": 3,
+  "by_category_6m_any_break": {
+    "finance": {
+      "pages": 7,
+      "any_break": 0.5786
+    },
+    "gov_legacy": {
+      "pages": 4,
+      "any_break": 0
+    },
+    "gov_portal": {
+      "pages": 7,
+      "any_break": 0.2143
+    },
+    "health": {
+      "pages": 8,
+      "any_break": 0.675
+    },
+    "logistics": {
+      "pages": 2,
+      "any_break": 0.0833
+    },
+    "retail": {
+      "pages": 6,
+      "any_break": 0.9167
+    }
+  },
+  "dropped": {
+    "npi_registry": "fewer than 3 interactive elements in static HTML",
+    "uscis_status": "fewer than 3 interactive elements in static HTML",
+    "sec_home": "only 5 usable quarterly captures",
+    "sam_gov": "fewer than 3 interactive elements in static HTML",
+    "cigna": "fewer than 3 interactive elements in static HTML",
+    "humana": "fewer than 3 interactive elements in static HTML",
+    "vanguard": "fewer than 3 interactive elements in static HTML",
+    "finra_brokercheck": "fewer than 3 interactive elements in static HTML",
+    "fdic_bankfind": "fewer than 3 interactive elements in static HTML",
+    "ups_track": "fewer than 3 interactive elements in static HTML",
+    "amtrak": "fewer than 3 interactive elements in static HTML",
+    "southwest": "fewer than 3 interactive elements in static HTML",
+    "united": "fewer than 3 interactive elements in static HTML",
+    "delta": "fewer than 3 interactive elements in static HTML",
+    "marriott": "fewer than 3 interactive elements in static HTML",
+    "hilton": "fewer than 3 interactive elements in static HTML",
+    "expedia": "fewer than 3 interactive elements in static HTML",
+    "craigslist": "fewer than 3 interactive elements in static HTML",
+    "bestbuy": "only 5 usable quarterly captures"
+  }
+}

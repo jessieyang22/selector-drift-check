@@ -1,0 +1,7 @@
+.venv/
+cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+fetch.log
+fetch2.log
